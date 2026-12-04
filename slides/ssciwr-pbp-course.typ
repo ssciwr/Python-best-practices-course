@@ -210,7 +210,7 @@
   Conda is common in scientific Python, especially when a project depends on compiled libraries or non-Python packages.
 
   ```bash
-  conda create -n my-project python=3.14.7
+  conda create -n my-project python=3.14.10
   conda activate my-project
   conda install numpy scipy
   python -m pip install ruff pytest
@@ -507,7 +507,7 @@ help: Remove unused import: `os`
       ```yaml
       repos:
         - repo: https://github.com/astral-sh/ruff-pre-commit
-          rev: v0.16.7
+          rev: v0.17.6
           hooks:
             - id: ruff-check
               args: [--fix, --show-fixes]
@@ -549,7 +549,7 @@ help: Remove unused import: `os`
       ```yaml
       repos:
         - repo: https://github.com/kynan/nbstripout
-          rev: 0.9.1
+          rev: 0.9.2
           hooks:
             - id: nbstripout
               files: ".ipynb"
@@ -589,7 +589,7 @@ help: Remove unused import: `os`
       ```yaml
       repos:
         - repo: https://github.com/astral-sh/ruff-pre-commit
-          rev: v0.16.7
+          rev: v0.17.6
           hooks:
             - id: ruff-check
               args: [--fix, --show-fixes]
@@ -856,7 +856,7 @@ help: Remove unused import: `os`
         columns: (1fr, 1fr),
         gutter: 1em,
         [
-          ```bash
+          ```text
           ├── CITATION.cff
           ├── codecov.yml
           ├── COPYING.md
@@ -864,16 +864,16 @@ help: Remove unused import: `os`
           ├── FILESTRUCTURE.md
           ├── LICENSE.md
           ├── notebooks
-          │   └── demo.ipynb
+          │   └── demo.ipynb
           ├── pyproject.toml
           ├── README.md
           ├── src
-          │   └── my_project
-          │       └── __init__.py
+          │   └── my_project
+          │       └── __init__.py
           ├── tests
-          │   ├── conftest.py
-          │   ├── __init__.py
-          │   └── test_my_project.py
+          │   ├── conftest.py
+          │   ├── __init__.py
+          │   └── test_my_project.py
           └── TODO.md
           ```
         ],
@@ -883,6 +883,16 @@ help: Remove unused import: `os`
       )
     ]
   )
+]
+
+
+#slide(title: "HGS MathComp Annual Retreat 2026 Survey")[
+    #align(center)[
+      Survey: #link("https://uni-heidelberg.evasys.de/evasys/online.php?p=GQHJH")
+      #figure(
+        image("figures/mathcomp-qr.png", width: 30%),
+      )
+    ]
 ]
 
 = Tests and Type Hints
@@ -1909,4 +1919,13 @@ help: Remove unused import: `os`
   ```
 
   5. Use a CLI agent (e.g., Codex), then you don't have to copy-paste code into a chat.
+]
+
+#slide(title: "HGS MathComp Annual Retreat 2026 Survey")[
+    #align(center)[
+      Survey: #link("https://uni-heidelberg.evasys.de/evasys/online.php?p=GQHJH")
+      #figure(
+        image("figures/mathcomp-qr.png", width: 30%),
+      )
+    ]
 ]

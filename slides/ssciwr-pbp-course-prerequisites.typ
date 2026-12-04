@@ -193,7 +193,7 @@
   Or with PowerShell and `winget`:
 
   ```powershell
-  winget install --id Python.Python.3.14.7 -e
+  winget install --id Python.Python.3.14.10 -e
   winget install --id Git.Git -e
   winget install --id GitHub.cli -e
   ```
@@ -353,7 +353,7 @@
   To check an equivalent environment:
 
   ```bash
-  conda create -n pbp-course python=3.14.7
+  conda create -n pbp-course python=3.14.10
   conda activate pbp-course
   python -m pip install ruff pytest mypy
   ```
