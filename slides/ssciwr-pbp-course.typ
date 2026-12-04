@@ -885,16 +885,6 @@ help: Remove unused import: `os`
   )
 ]
 
-
-#slide(title: "HGS MathComp Annual Retreat 2026 Survey")[
-    #align(center)[
-      Survey: #link("https://uni-heidelberg.evasys.de/evasys/online.php?p=GQHJH")
-      #figure(
-        image("figures/mathcomp-qr.png", width: 30%),
-      )
-    ]
-]
-
 = Tests and Type Hints
 
 #slide(title: "Why tests are essential?")[
@@ -1919,13 +1909,4 @@ help: Remove unused import: `os`
   ```
 
   5. Use a CLI agent (e.g., Codex), then you don't have to copy-paste code into a chat.
-]
-
-#slide(title: "HGS MathComp Annual Retreat 2026 Survey")[
-    #align(center)[
-      Survey: #link("https://uni-heidelberg.evasys.de/evasys/online.php?p=GQHJH")
-      #figure(
-        image("figures/mathcomp-qr.png", width: 30%),
-      )
-    ]
 ]
