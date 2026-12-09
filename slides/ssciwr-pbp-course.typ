@@ -175,7 +175,7 @@
   - `.gitignore` for files that should not be committed
 
   For this course:
-  - `gh student accept ssciwr-courses pbp-2026-09-16 <assignment-name>`
+  - `gh student accept ssciwr-courses pbp-2026-12-10 <assignment-name>`
   - `gh student submit`
 
 ]
@@ -572,7 +572,7 @@ help: Remove unused import: `os`
   #align(center)[Your colleagues won't be able to mess up your code!]
 ]
 
-#slide(title: [Task 1: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 ruff")])[
+#slide(title: [Task 1: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 ruff")])[
   #grid(
     columns: (1fr, 1fr),
     rows: 2,
@@ -776,7 +776,7 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 2: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 packaging")])[
+#slide(title: [Task 2: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 packaging")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1038,7 +1038,7 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 tests")])[
+#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1062,7 +1062,7 @@ help: Remove unused import: `os`
   ]
 ]
 
-#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 tests")])[
+#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1088,7 +1088,7 @@ help: Remove unused import: `os`
   ```
 ]
 
-#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 tests")])[
+#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1350,7 +1350,7 @@ help: Remove unused import: `os`
   The guard prevents `main()` from running when tests or other programs import the module.
 ]
 
-#slide(title: [Task 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 pitfalls")])[
+#slide(title: [Task 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")])[
 
   #grid(
     columns: (1fr, 1fr),
@@ -1398,7 +1398,7 @@ help: Remove unused import: `os`
     ]
   )
 ]
-#slide(title: [Task 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 pitfalls")])[
+#slide(title: [Task 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")])[
 
   #grid(
     columns: (1fr, 1fr),
@@ -1810,7 +1810,7 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 readable-python")])[
+#slide(title: [Task 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")])[
 
   #grid(
     columns: (1.1fr, 1fr),
@@ -1866,7 +1866,7 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-09-16 readable-python")])[
+#slide(title: [Task 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")])[
   ```python
     from dataclasses import FrozenInstanceError
     import pytest
