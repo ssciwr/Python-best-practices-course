@@ -572,7 +572,14 @@ help: Remove unused import: `os`
   #align(center)[Your colleagues won't be able to mess up your code!]
 ]
 
-#slide(title: [Task 1: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 ruff")])[
+#slide(title: [Exercise 1: ruff and pre-commit])[
+  #align(center + horizon)[
+    #set text(size: 1.5em)
+    #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 ruff")
+  ]
+]
+
+#slide(title: [Exercise 1: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 ruff")])[
   #grid(
     columns: (1fr, 1fr),
     rows: 2,
@@ -776,7 +783,14 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 2: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 packaging")])[
+#slide(title: [Exercise 2: Python packaging])[
+  #align(center + horizon)[
+    #set text(size: 1.5em)
+    #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 packaging")
+  ]
+]
+
+#slide(title: [Exercise 2: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 packaging")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1038,7 +1052,14 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
+#slide(title: [Exercise 3: Python testing])[
+  #align(center + horizon)[
+    #set text(size: 1.5em)
+    #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")
+  ]
+]
+
+#slide(title: [Exercise 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1062,7 +1083,7 @@ help: Remove unused import: `os`
   ]
 ]
 
-#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
+#slide(title: [Exercise 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1088,7 +1109,7 @@ help: Remove unused import: `os`
   ```
 ]
 
-#slide(title: [Task 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
+#slide(title: [Exercise 3: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 tests")])[
   #grid(
     columns: (1fr, 1fr),
     gutter: 1em,
@@ -1350,7 +1371,14 @@ help: Remove unused import: `os`
   The guard prevents `main()` from running when tests or other programs import the module.
 ]
 
-#slide(title: [Task 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")])[
+#slide(title: [Exercise 4: Pitfalls])[
+  #align(center + horizon)[
+    #set text(size: 1.5em)
+    #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")
+  ]
+]
+
+#slide(title: [Exercise 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")])[
 
   #grid(
     columns: (1fr, 1fr),
@@ -1398,7 +1426,7 @@ help: Remove unused import: `os`
     ]
   )
 ]
-#slide(title: [Task 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")])[
+#slide(title: [Exercise 4: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 pitfalls")])[
 
   #grid(
     columns: (1fr, 1fr),
@@ -1810,7 +1838,14 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")])[
+#slide(title: [Exercise 5: Better python])[
+  #align(center + horizon)[
+    #set text(size: 1.5em)
+    #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")
+  ]
+]
+
+#slide(title: [Exercise 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")])[
 
   #grid(
     columns: (1.1fr, 1fr),
@@ -1866,7 +1901,7 @@ help: Remove unused import: `os`
   )
 ]
 
-#slide(title: [Task 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")])[
+#slide(title: [Exercise 5: #raw(block: false, lang: "bash", "gh student accept ssciwr-courses pbp-2026-12-10 readable-python")])[
   ```python
     from dataclasses import FrozenInstanceError
     import pytest
